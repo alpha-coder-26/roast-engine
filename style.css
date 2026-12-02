@@ -1,52 +1,232 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root { color-scheme: dark; }
+
+/* ===== ROAST ENGINE: NEW DESIGN ===== */
+
 .stApp {
-  background: radial-gradient(circle at 12% 5%, #3a1014 0, transparent 32%),
-              radial-gradient(circle at 90% 30%, #241018 0, transparent 28%), #09090d;
-  color: #f7f2f2; font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(ellipse at top, #35120f 0%, #151014 45%, #09090c 100%);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
 }
-.block-container { max-width: 1050px; padding-top: 2rem; padding-bottom: 4rem; }
-h1,h2,h3 { font-family: 'Space Grotesk', sans-serif !important; color: #fff !important; }
-.main-header { text-align:center; padding: 12px 0 28px; }
-.brand { color:#ff5a36; font-weight:800; letter-spacing:4px; font-size:14px; }
-.tagline { color:#c6b9bb; letter-spacing:2px; font-size:12px; margin-top:8px; }
-.hero-panel,.report-panel,.question-panel {
-  background:linear-gradient(145deg,rgba(45,20,26,.96),rgba(17,16,23,.98));
-  border:1px solid rgba(255,90,54,.35); border-radius:24px;
-  padding:32px; box-shadow:0 18px 60px rgba(0,0,0,.25); margin:12px 0 22px;
+
+.block-container {
+    max-width: 1050px;
+    padding: 3rem 2rem 4rem;
 }
-.hero-icon { font-size:46px; text-align:center; margin-bottom:10px; }
-.hero-heading { text-align:center; font:700 clamp(30px,5vw,54px) 'Space Grotesk'; line-height:1.08; }
-.hero-heading span { color:#ff603d; }
-.hero-description { text-align:center; color:#d2c4c6; font-size:17px; line-height:1.8; margin:20px auto 4px; max-width:650px; }
-.stat-row { display:flex; gap:12px; margin:18px 0 25px; }
-.stat { flex:1; text-align:center; background:#17141b; border:1px solid #35232a; padding:18px 8px; border-radius:16px; }
-.stat strong { display:block; color:#ff704d; font:700 27px 'Space Grotesk'; }
-.stat span { color:#c8bfc2; font-size:12px; letter-spacing:1px; }
-.question-panel { padding:26px 30px; }
-.question-number { color:#ff7655; font-size:12px; font-weight:800; letter-spacing:2px; }
-.question-text { color:#fff; font:700 clamp(23px,3vw,32px) 'Space Grotesk'; line-height:1.25; margin-top:10px; }
-[data-testid="stRadio"] label, [data-testid="stRadio"] label p,
-[data-testid="stRadio"] p { color:#f5eeee !important; font-size:16px !important; line-height:1.5 !important; }
-[data-testid="stRadio"] > div { gap:10px; }
-[data-testid="stRadio"] label { background:#1b171e; border:1px solid #49303a; border-radius:13px; padding:12px 15px; }
-[data-testid="stRadio"] label:hover { border-color:#ff6544; background:#2a1b21; }
+
+/* HEADER */
+
+.main-title {
+    text-align: center;
+    font-size: 64px;
+    font-weight: 1000;
+    color: #ff563d;
+    letter-spacing: 4px;
+    text-shadow: 0 0 25px #ff321d66;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #e2b8ad;
+    font-size: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+/* SECTION HEADINGS */
+
+.section-title {
+    color: #ff6248;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+
+.roast-card {
+    background: linear-gradient(135deg, #241719, #17151a);
+    border: 1px solid #71342f;
+    border-radius: 18px;
+    padding: 35px;
+    margin: 25px 0;
+    box-shadow: 0 8px 30px #00000055;
+}
+
+/* QUESTIONS */
+
+.question-text {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+/* RADIO OPTIONS */
+
+.stRadio > label {
+    font-size: 18px !important;
+    color: #ff9a83 !important;
+    font-weight: bold !important;
+}
+
+.stRadio div[role="radiogroup"] {
+    gap: 15px;
+}
+
+.stRadio div[role="radiogroup"] label {
+    background: #211a20;
+    border: 1px solid #63332f;
+    border-radius: 13px;
+    padding: 16px 20px;
+    transition: 0.2s;
+}
+
+.stRadio div[role="radiogroup"] label:hover {
+    border-color: #ff6548;
+    background: #351c1d;
+}
+
+/* BUTTONS */
+
 .stButton button {
-  border:1px solid #ff6544; border-radius:12px; min-height:48px;
-  background:linear-gradient(90deg,#c93628,#ff6844); color:white; font-weight:800;
+    width: 100%;
+    min-height: 55px;
+    background: linear-gradient(90deg, #ff4b35, #ff7950);
+    color: #111111;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 900;
+    transition: 0.2s;
 }
-.stButton button:hover { border-color:#ff9a7d; color:white; transform:translateY(-1px); }
-.report-score { font:700 78px 'Space Grotesk'; color:#ff704d; text-align:center; line-height:1; }
-.score-label { text-align:center; color:#d0bfc2; letter-spacing:3px; font-size:12px; }
-.verdict-title { color:#ff704d; font:700 clamp(26px,4vw,42px) 'Space Grotesk'; text-align:center; margin:10px 0 18px; }
-.report-copy { color:#eee3e5; font-size:17px; line-height:1.8; }
-.roast-line { background:#1b171e; border-left:3px solid #ff6544; padding:13px 16px; margin:9px 0; border-radius:8px; color:#f3e8e9; }
-.final-verdict { background:linear-gradient(135deg,#451a20,#21151d); border:1px solid #a83b34; border-radius:18px; padding:24px; color:#fff; font-size:19px; line-height:1.7; }
-.small-muted { color:#a99da0; font-size:12px; text-align:center; margin-top:26px; }
-div[data-testid="stProgress"] > div > div { background:#ff6241; }
-@media(max-width:700px) {
- .hero-panel,.report-panel,.question-panel { padding:20px; }
- .stat-row { gap:7px; }
- .stat { padding:14px 4px; }
- .stat strong { font-size:22px; }
+
+.stButton button:hover {
+    background: #ff9277;
+    color: #111111;
+    box-shadow: 0 0 22px #ff563d66;
+    transform: translateY(-2px);
+}
+
+/* INPUT */
+
+.stTextInput input {
+    min-height: 55px;
+    background: #201a20;
+    color: #ffffff;
+    border: 1px solid #824039;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+/* PROGRESS BAR */
+
+div[data-testid="stProgress"] {
+    height: 5px;
+}
+
+div[data-testid="stProgress"] > div {
+    background: #352020;
+    border-radius: 20px;
+}
+
+div[data-testid="stProgress"] > div > div {
+    background: linear-gradient(90deg, #ff382e, #ff9a52);
+    border-radius: 20px;
+}
+
+/* REPORT */
+
+.report-title {
+    color: #ff6045;
+    font-size: 43px;
+    font-weight: 1000;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.report-score {
+    color: #ff6749;
+    font-size: 95px;
+    font-weight: 1000;
+    text-align: center;
+    text-shadow: 0 0 25px #ff503855;
+}
+
+.report-subtitle {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* ROAST TEXT */
+
+.roast-text {
+    color: #f0dfe0;
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+/* FINAL VERDICT */
+
+.final-verdict {
+    background: linear-gradient(120deg, #481d1b, #241315);
+    border: 1px solid #a84739;
+    border-left: 7px solid #ff593f;
+    padding: 30px;
+    border-radius: 14px;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 900;
+    line-height: 1.6;
+    margin-top: 25px;
+    box-shadow: 0 8px 30px #00000055;
+}
+
+/* GENERAL TEXT */
+
+.stMarkdown p,
+.stMarkdown li {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+hr {
+    border-color: #57302d;
+    margin: 30px 0;
+}
+
+.small-note {
+    color: #a18b8b;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .main-title {
+        font-size: 38px;
+    }
+
+    .question-text {
+        font-size: 24px;
+    }
+
+    .report-score {
+        font-size: 70px;
+    }
+
+    .final-verdict {
+        font-size: 21px;
+    }
+
+    .block-container {
+        padding: 1.5rem 1rem;
+    }
 }
